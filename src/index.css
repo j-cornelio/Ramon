@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Marcellus&family=Pliant:ital,wght@0,100..900;1,100..900&family=Rum+Raisin&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-chunky: "Fredoka", sans-serif;
+  --font-mystery: "Rum Raisin", sans-serif;
+  --font-marcellus: "Marcellus", serif;
+  --font-pliant: "Pliant", sans-serif;
+}
+
+/* Custom styling for standard styles that tailwind handles or special custom utilities */
+.stroke-thick {
+  -webkit-text-stroke: 1.5px #1d2c33;
+}
+
+.stroke-logo {
+  -webkit-text-stroke: 2.5px #1d2c33;
+}
+
+/* Drifting clouds styling fallback if needed or custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 44, 51, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(29, 44, 51, 0.4);
+}
+
+/* Continuous background rotation for badges */
+@keyframes spin-badge {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-badge {
+  animation: spin-badge 20s linear infinite;
+}
+
+.animate-spin-badge-fast {
+  animation: spin-badge 8s linear infinite;
+}
+
+/* Gently swaying palm tree trunk and leaves */
+@keyframes sway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.animate-sway {
+  transform-origin: bottom center;
+  animation: sway 6s ease-in-out infinite;
+}
+
+@keyframes sway-leaves {
+  0%, 100% {
+    transform: rotate(0deg) skewX(0deg);
+  }
+  50% {
+    transform: rotate(-1.5deg) skewX(-1.5deg);
+  }
+}
+
+.animate-sway-leaves {
+  transform-origin: bottom center;
+  animation: sway-leaves 4s ease-in-out infinite;
+}
+
+/* Cartoon shadow or outline */
+.retro-box-shadow {
+  box-shadow: 4px 4px 0px #1d2c33;
+}
+
+.retro-box-shadow-hover {
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.retro-box-shadow-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #1d2c33;
+}
+
+.retro-box-shadow-hover:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #1d2c33;
+}
+
+/* Make all text 10% larger on mobile screens */
+@media (max-width: 767px) {
+  html {
+    font-size: 110% !important;
+  }
+  
+  .text-\[9px\] { font-size: 10px !important; }
+  .text-\[10px\] { font-size: 11px !important; }
+  .text-\[11px\] { font-size: 12px !important; }
+  .text-\[12px\] { font-size: 13.2px !important; }
+  .text-\[12\.5px\] { font-size: 13.75px !important; }
+  .text-\[13px\] { font-size: 14.3px !important; }
+  .text-\[14px\] { font-size: 15.4px !important; }
+  .text-\[15px\] { font-size: 16.5px !important; }
+  .text-\[16px\] { font-size: 17.6px !important; }
+  .text-\[17px\] { font-size: 18.7px !important; }
+  .text-\[18px\] { font-size: 19.8px !important; }
+  .text-\[21px\] { font-size: 23.1px !important; }
+}
+

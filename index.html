@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+    <script>
+      // Suppress unhelpful cross-origin "Script error." and benign ResizeObserver loop errors
+      window.addEventListener('error', function(e) {
+        if (e.message && (
+          e.message.toLowerCase().includes('script error') || 
+          e.message.toLowerCase().includes('resizeobserver') ||
+          e.message.toLowerCase().includes('websocket')
+        )) {
+          e.stopImmediatePropagation();
+          e.preventDefault();
+        }
+      }, true);
+      
+      window.onerror = function(message, url, line, col, error) {
+        if (message && (
+          message.toLowerCase().includes('script error') || 
+          message.toLowerCase().includes('resizeobserver') ||
+          message.toLowerCase().includes('websocket')
+        )) {
+          return true; // prevent default browser handling
+        }
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

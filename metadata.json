@@ -1,0 +1,6 @@
+{
+  "name": "Chillo",
+  "description": "Interactive landing page and brand experience for Chillo Coffee & Energy Drink, featuring rich motion animations, flavor selector, and custom retro illustrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
